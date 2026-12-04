@@ -64,6 +64,16 @@ jobs:
       - GoReleaser
       - Tests
     steps:
+      # <version>.main: the build Kargo may deploy on eks-formance-staging-euw1-01,
+      # once this job's needs passed. Before deploy-staging, which targets the
+      # old staging cluster.
+      - uses: formancehq/ci/actions/deploy-tag@v1
+        with:
+          images: ghcr.io/formancehq/payments
+          version: ${{ needs.GoReleaser.outputs.version }}
+          token: ${{ secrets.NUMARY_GITHUB_TOKEN }}
+          login-username: NumaryBot
+
       - uses: formancehq/ci/actions/deploy-staging@v1
         with:
           component: payments
