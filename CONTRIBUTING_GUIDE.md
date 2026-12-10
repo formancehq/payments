@@ -35,8 +35,8 @@ docker compose up
 - Docker Compose: https://docs.docker.com/compose/
 - Dev compose setup: see [docker-compose.dev.yml](./docker-compose.dev.yml) and [docker-compose.yml](./docker-compose.yml)
 
-The Nix shell uses upstream Go 1.26.10 and its matching `buildGo126Module`
-from the locked `go-stable` input (nixpkgs `staging-next-26.05`). Keeping the
+The Nix shell uses upstream Go 1.27.4 and its matching `buildGo127Module`
+from the locked `go-stable` input (nixpkgs 26.05). Keeping the
 complete upstream compiler package preserves its public binary-cache identity;
 the root package set and unrelated tools remain independently pinned. Mockgen
 and the existing golangci-lint 2.11.0 recipe use that same Go builder, and
