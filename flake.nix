@@ -1,12 +1,12 @@
 {
-  description = "A Nix-flake-based Go 1.26 development environment";
+  description = "A Nix-flake-based Go 1.27 development environment";
 
   inputs = {
     nixpkgs.url = "https://flakehub.com/f/NixOS/nixpkgs/0.2511";
     nixpkgs-unstable.url = "https://flakehub.com/f/NixOS/nixpkgs/0.1";
 
     # Keep the compiler and its builder upstream; preserve all other tool pins.
-    go-stable.url = "github:NixOS/nixpkgs/82357ce01ff800eb847c08107682d506a461959f";
+    go-stable.url = "github:NixOS/nixpkgs/9aa1957a97793db1ac0df0b9f6a9d1da286a24f9";
 
     nur = {
       url = "github:nix-community/NUR";
@@ -91,8 +91,8 @@
         let
           # Use the complete upstream package to preserve binary-cache identity.
           goPkgs = import go-stable { inherit system; };
-          go = goPkgs.go_1_26;
-          buildGoModule = goPkgs.buildGo126Module;
+          go = goPkgs.go_1_27;
+          buildGoModule = goPkgs.buildGo127Module;
           # Preserve the existing linter version, using the shell's compiler.
           golangci-lint = pkgs-unstable.golangci-lint.override {
             buildGo126Module = buildGoModule;
