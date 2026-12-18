@@ -60,7 +60,7 @@ Accept: application/json
 ```json
 {
   "reference": "string",
-  "connectorID": "string",
+  "connectorID": "c3RyaW5n",
   "createdAt": "2019-08-24T14:15:22Z",
   "accountName": "string",
   "type": "UNKNOWN",
@@ -87,7 +87,7 @@ Accept: application/json
 {
   "data": {
     "id": "string",
-    "connectorID": "string",
+    "connectorID": "c3RyaW5n",
     "connector": {
       "id": "string",
       "reference": "string",
@@ -171,7 +171,7 @@ Accept: application/json
     "data": [
       {
         "id": "string",
-        "connectorID": "string",
+        "connectorID": "c3RyaW5n",
         "connector": {
           "id": "string",
           "reference": "string",
@@ -237,7 +237,7 @@ Accept: application/json
 {
   "data": {
     "id": "string",
-    "connectorID": "string",
+    "connectorID": "c3RyaW5n",
     "connector": {
       "id": "string",
       "reference": "string",
@@ -619,7 +619,7 @@ Accept: application/json
 
 ```json
 {
-  "connectorID": "string"
+  "connectorID": "c3RyaW5n"
 }
 ```
 
@@ -1192,7 +1192,7 @@ Accept: application/json
     "data": [
       {
         "id": "string",
-        "connectorID": "string",
+        "connectorID": "c3RyaW5n",
         "createdAt": "2019-08-24T14:15:22Z",
         "pausedAt": "2019-08-24T14:15:22Z",
         "pausedReason": "string"
@@ -1244,7 +1244,7 @@ Accept: application/json
 {
   "data": {
     "id": "string",
-    "connectorID": "string",
+    "connectorID": "c3RyaW5n",
     "createdAt": "2019-08-24T14:15:22Z",
     "pausedAt": "2019-08-24T14:15:22Z",
     "pausedReason": "string"
@@ -1306,7 +1306,7 @@ Accept: application/json
     "data": [
       {
         "id": "string",
-        "connectorID": "string",
+        "connectorID": "c3RyaW5n",
         "scheduleID": "string",
         "createdAt": "2019-08-24T14:15:22Z",
         "updatedAt": "2019-08-24T14:15:22Z",
@@ -1394,7 +1394,7 @@ the exchange.
     "data": [
       {
         "id": "string",
-        "connectorID": "string",
+        "connectorID": "c3RyaW5n",
         "provider": "string",
         "reference": "string",
         "clientOrderID": "string",
@@ -1496,7 +1496,7 @@ given ID, or when the ID cannot be decoded.
 {
   "data": {
     "id": "string",
-    "connectorID": "string",
+    "connectorID": "c3RyaW5n",
     "provider": "string",
     "reference": "string",
     "clientOrderID": "string",
@@ -1621,7 +1621,7 @@ such as `connectorID`, `reference`, `status`, `sourceAsset`,
     "data": [
       {
         "id": "string",
-        "connectorID": "string",
+        "connectorID": "c3RyaW5n",
         "provider": "string",
         "reference": "string",
         "createdAt": "2019-08-24T14:15:22Z",
@@ -1696,7 +1696,7 @@ for the given ID.
 {
   "data": {
     "id": "string",
-    "connectorID": "string",
+    "connectorID": "c3RyaW5n",
     "provider": "string",
     "reference": "string",
     "createdAt": "2019-08-24T14:15:22Z",
@@ -1752,15 +1752,15 @@ Accept: application/json
 ```json
 {
   "reference": "string",
-  "connectorID": "string",
+  "connectorID": "c3RyaW5n",
   "createdAt": "2019-08-24T14:15:22Z",
   "type": "UNKNOWN",
   "initialAmount": 0,
   "amount": 0,
   "asset": "string",
   "scheme": "string",
-  "sourceAccountID": "string",
-  "destinationAccountID": "string",
+  "sourceAccountID": "c3RyaW5n",
+  "destinationAccountID": "c3RyaW5n",
   "metadata": {
     "property1": "string",
     "property2": "string"
@@ -1796,7 +1796,7 @@ Accept: application/json
 {
   "data": {
     "id": "string",
-    "connectorID": "string",
+    "connectorID": "c3RyaW5n",
     "provider": "string",
     "reference": "string",
     "createdAt": "2019-08-24T14:15:22Z",
@@ -1806,8 +1806,8 @@ Accept: application/json
     "asset": "string",
     "scheme": "string",
     "status": "UNKNOWN",
-    "sourceAccountID": "string",
-    "destinationAccountID": "string",
+    "sourceAccountID": "c3RyaW5n",
+    "destinationAccountID": "c3RyaW5n",
     "metadata": {
       "property1": "string",
       "property2": "string"
@@ -1892,7 +1892,7 @@ Accept: application/json
     "data": [
       {
         "id": "string",
-        "connectorID": "string",
+        "connectorID": "c3RyaW5n",
         "provider": "string",
         "reference": "string",
         "createdAt": "2019-08-24T14:15:22Z",
@@ -1902,8 +1902,8 @@ Accept: application/json
         "asset": "string",
         "scheme": "string",
         "status": "UNKNOWN",
-        "sourceAccountID": "string",
-        "destinationAccountID": "string",
+        "sourceAccountID": "c3RyaW5n",
+        "destinationAccountID": "c3RyaW5n",
         "metadata": {
           "property1": "string",
           "property2": "string"
@@ -1970,7 +1970,7 @@ Accept: application/json
 {
   "data": {
     "id": "string",
-    "connectorID": "string",
+    "connectorID": "c3RyaW5n",
     "provider": "string",
     "reference": "string",
     "createdAt": "2019-08-24T14:15:22Z",
@@ -1980,8 +1980,8 @@ Accept: application/json
     "asset": "string",
     "scheme": "string",
     "status": "UNKNOWN",
-    "sourceAccountID": "string",
-    "destinationAccountID": "string",
+    "sourceAccountID": "c3RyaW5n",
+    "destinationAccountID": "c3RyaW5n",
     "metadata": {
       "property1": "string",
       "property2": "string"
@@ -2097,13 +2097,13 @@ Accept: application/json
 {
   "reference": "string",
   "scheduledAt": "2019-08-24T14:15:22Z",
-  "connectorID": "string",
+  "connectorID": "c3RyaW5n",
   "description": "string",
   "type": "UNKNOWN",
   "amount": 0,
   "asset": "string",
-  "sourceAccountID": "string",
-  "destinationAccountID": "string",
+  "sourceAccountID": "c3RyaW5n",
+  "destinationAccountID": "c3RyaW5n",
   "metadata": {
     "property1": "string",
     "property2": "string"
@@ -2195,7 +2195,7 @@ Accept: application/json
     "data": [
       {
         "id": "string",
-        "connectorID": "string",
+        "connectorID": "c3RyaW5n",
         "provider": "string",
         "reference": "string",
         "createdAt": "2019-08-24T14:15:22Z",
@@ -2205,8 +2205,8 @@ Accept: application/json
         "amount": 0,
         "asset": "string",
         "status": "UNKNOWN",
-        "sourceAccountID": "string",
-        "destinationAccountID": "string",
+        "sourceAccountID": "c3RyaW5n",
+        "destinationAccountID": "c3RyaW5n",
         "error": "string",
         "metadata": {
           "property1": "string",
@@ -2304,7 +2304,7 @@ Accept: application/json
 {
   "data": {
     "id": "string",
-    "connectorID": "string",
+    "connectorID": "c3RyaW5n",
     "provider": "string",
     "reference": "string",
     "createdAt": "2019-08-24T14:15:22Z",
@@ -2314,8 +2314,8 @@ Accept: application/json
     "amount": 0,
     "asset": "string",
     "status": "UNKNOWN",
-    "sourceAccountID": "string",
-    "destinationAccountID": "string",
+    "sourceAccountID": "c3RyaW5n",
+    "destinationAccountID": "c3RyaW5n",
     "error": "string",
     "metadata": {
       "property1": "string",
@@ -2660,7 +2660,7 @@ Accept: application/json
     "data": [
       {
         "id": "string",
-        "connectorID": "string",
+        "connectorID": "c3RyaW5n",
         "provider": "string",
         "reference": "string",
         "createdAt": "2019-08-24T14:15:22Z",
@@ -2670,8 +2670,8 @@ Accept: application/json
         "asset": "string",
         "scheme": "string",
         "status": "UNKNOWN",
-        "sourceAccountID": "string",
-        "destinationAccountID": "string",
+        "sourceAccountID": "c3RyaW5n",
+        "destinationAccountID": "c3RyaW5n",
         "metadata": {
           "property1": "string",
           "property2": "string"
@@ -3579,7 +3579,7 @@ Accept: application/json
 
 ```json
 {
-  "connectorID": "string"
+  "connectorID": "c3RyaW5n"
 }
 ```
 
@@ -4123,7 +4123,7 @@ Accept: application/json
     "status": "PROCESSING",
     "createdAt": "2019-08-24T14:15:22Z",
     "updatedAt": "2019-08-24T14:15:22Z",
-    "connectorID": "string",
+    "connectorID": "c3RyaW5n",
     "createdObjectID": "string",
     "error": "string"
   }
@@ -4179,7 +4179,7 @@ None ( Scopes: payments:read )
     "data": [
       {
         "id": "string",
-        "connectorID": "string",
+        "connectorID": "c3RyaW5n",
         "connector": {
           "id": "string",
           "reference": "string",
@@ -4227,7 +4227,7 @@ None ( Scopes: payments:read )
 {
   "data": {
     "id": "string",
-    "connectorID": "string",
+    "connectorID": "c3RyaW5n",
     "connector": {
       "id": "string",
       "reference": "string",
@@ -4267,7 +4267,7 @@ None ( Scopes: payments:read )
 ```json
 {
   "reference": "string",
-  "connectorID": "string",
+  "connectorID": "c3RyaW5n",
   "createdAt": "2019-08-24T14:15:22Z",
   "accountName": "string",
   "type": "UNKNOWN",
@@ -4303,7 +4303,7 @@ None ( Scopes: payments:read )
 {
   "data": {
     "id": "string",
-    "connectorID": "string",
+    "connectorID": "c3RyaW5n",
     "connector": {
       "id": "string",
       "reference": "string",
@@ -4343,7 +4343,7 @@ None ( Scopes: payments:read )
 ```json
 {
   "id": "string",
-  "connectorID": "string",
+  "connectorID": "c3RyaW5n",
   "connector": {
     "id": "string",
     "reference": "string",
@@ -4564,7 +4564,7 @@ Whether an account is internal to the provider or belongs to an external party
 
 ```json
 {
-  "connectorID": "string"
+  "connectorID": "c3RyaW5n"
 }
 
 ```
@@ -5117,7 +5117,7 @@ Partial connector configuration. Omitted fields preserve stored values, recursiv
     "data": [
       {
         "id": "string",
-        "connectorID": "string",
+        "connectorID": "c3RyaW5n",
         "createdAt": "2019-08-24T14:15:22Z",
         "pausedAt": "2019-08-24T14:15:22Z",
         "pausedReason": "string"
@@ -5150,7 +5150,7 @@ Partial connector configuration. Omitted fields preserve stored values, recursiv
 {
   "data": {
     "id": "string",
-    "connectorID": "string",
+    "connectorID": "c3RyaW5n",
     "createdAt": "2019-08-24T14:15:22Z",
     "pausedAt": "2019-08-24T14:15:22Z",
     "pausedReason": "string"
@@ -5182,7 +5182,7 @@ Partial connector configuration. Omitted fields preserve stored values, recursiv
     "data": [
       {
         "id": "string",
-        "connectorID": "string",
+        "connectorID": "c3RyaW5n",
         "scheduleID": "string",
         "createdAt": "2019-08-24T14:15:22Z",
         "updatedAt": "2019-08-24T14:15:22Z",
@@ -5289,7 +5289,7 @@ Summary of a connector, without its configuration
 ```json
 {
   "id": "string",
-  "connectorID": "string",
+  "connectorID": "c3RyaW5n",
   "createdAt": "2019-08-24T14:15:22Z",
   "pausedAt": "2019-08-24T14:15:22Z",
   "pausedReason": "string"
@@ -5319,7 +5319,7 @@ A recurring job a connector runs to fetch data from its provider
 ```json
 {
   "id": "string",
-  "connectorID": "string",
+  "connectorID": "c3RyaW5n",
   "scheduleID": "string",
   "createdAt": "2019-08-24T14:15:22Z",
   "updatedAt": "2019-08-24T14:15:22Z",
@@ -5353,15 +5353,15 @@ A recurring job a connector runs to fetch data from its provider
 ```json
 {
   "reference": "string",
-  "connectorID": "string",
+  "connectorID": "c3RyaW5n",
   "createdAt": "2019-08-24T14:15:22Z",
   "type": "UNKNOWN",
   "initialAmount": 0,
   "amount": 0,
   "asset": "string",
   "scheme": "string",
-  "sourceAccountID": "string",
-  "destinationAccountID": "string",
+  "sourceAccountID": "c3RyaW5n",
+  "destinationAccountID": "c3RyaW5n",
   "metadata": {
     "property1": "string",
     "property2": "string"
@@ -5444,7 +5444,7 @@ A recurring job a connector runs to fetch data from its provider
 {
   "data": {
     "id": "string",
-    "connectorID": "string",
+    "connectorID": "c3RyaW5n",
     "provider": "string",
     "reference": "string",
     "createdAt": "2019-08-24T14:15:22Z",
@@ -5454,8 +5454,8 @@ A recurring job a connector runs to fetch data from its provider
     "asset": "string",
     "scheme": "string",
     "status": "UNKNOWN",
-    "sourceAccountID": "string",
-    "destinationAccountID": "string",
+    "sourceAccountID": "c3RyaW5n",
+    "destinationAccountID": "c3RyaW5n",
     "metadata": {
       "property1": "string",
       "property2": "string"
@@ -5526,7 +5526,7 @@ A recurring job a connector runs to fetch data from its provider
     "data": [
       {
         "id": "string",
-        "connectorID": "string",
+        "connectorID": "c3RyaW5n",
         "provider": "string",
         "reference": "string",
         "createdAt": "2019-08-24T14:15:22Z",
@@ -5536,8 +5536,8 @@ A recurring job a connector runs to fetch data from its provider
         "asset": "string",
         "scheme": "string",
         "status": "UNKNOWN",
-        "sourceAccountID": "string",
-        "destinationAccountID": "string",
+        "sourceAccountID": "c3RyaW5n",
+        "destinationAccountID": "c3RyaW5n",
         "metadata": {
           "property1": "string",
           "property2": "string"
@@ -5586,7 +5586,7 @@ A recurring job a connector runs to fetch data from its provider
 {
   "data": {
     "id": "string",
-    "connectorID": "string",
+    "connectorID": "c3RyaW5n",
     "provider": "string",
     "reference": "string",
     "createdAt": "2019-08-24T14:15:22Z",
@@ -5596,8 +5596,8 @@ A recurring job a connector runs to fetch data from its provider
     "asset": "string",
     "scheme": "string",
     "status": "UNKNOWN",
-    "sourceAccountID": "string",
-    "destinationAccountID": "string",
+    "sourceAccountID": "c3RyaW5n",
+    "destinationAccountID": "c3RyaW5n",
     "metadata": {
       "property1": "string",
       "property2": "string"
@@ -5638,7 +5638,7 @@ A recurring job a connector runs to fetch data from its provider
 ```json
 {
   "id": "string",
-  "connectorID": "string",
+  "connectorID": "c3RyaW5n",
   "provider": "string",
   "reference": "string",
   "createdAt": "2019-08-24T14:15:22Z",
@@ -5648,8 +5648,8 @@ A recurring job a connector runs to fetch data from its provider
   "asset": "string",
   "scheme": "string",
   "status": "UNKNOWN",
-  "sourceAccountID": "string",
-  "destinationAccountID": "string",
+  "sourceAccountID": "c3RyaW5n",
+  "destinationAccountID": "c3RyaW5n",
   "metadata": {
     "property1": "string",
     "property2": "string"
@@ -5821,7 +5821,7 @@ Where a payment stands in its lifecycle
     "data": [
       {
         "id": "string",
-        "connectorID": "string",
+        "connectorID": "c3RyaW5n",
         "provider": "string",
         "reference": "string",
         "clientOrderID": "string",
@@ -5896,7 +5896,7 @@ Where a payment stands in its lifecycle
 {
   "data": {
     "id": "string",
-    "connectorID": "string",
+    "connectorID": "c3RyaW5n",
     "provider": "string",
     "reference": "string",
     "clientOrderID": "string",
@@ -5963,7 +5963,7 @@ Where a payment stands in its lifecycle
 ```json
 {
   "id": "string",
-  "connectorID": "string",
+  "connectorID": "c3RyaW5n",
   "provider": "string",
   "reference": "string",
   "clientOrderID": "string",
@@ -6258,7 +6258,7 @@ How long an order is valid on the exchange.
     "data": [
       {
         "id": "string",
-        "connectorID": "string",
+        "connectorID": "c3RyaW5n",
         "provider": "string",
         "reference": "string",
         "createdAt": "2019-08-24T14:15:22Z",
@@ -6306,7 +6306,7 @@ How long an order is valid on the exchange.
 {
   "data": {
     "id": "string",
-    "connectorID": "string",
+    "connectorID": "c3RyaW5n",
     "provider": "string",
     "reference": "string",
     "createdAt": "2019-08-24T14:15:22Z",
@@ -6346,7 +6346,7 @@ How long an order is valid on the exchange.
 ```json
 {
   "id": "string",
-  "connectorID": "string",
+  "connectorID": "c3RyaW5n",
   "provider": "string",
   "reference": "string",
   "createdAt": "2019-08-24T14:15:22Z",
@@ -6440,13 +6440,13 @@ Lifecycle of a conversion.
 {
   "reference": "string",
   "scheduledAt": "2019-08-24T14:15:22Z",
-  "connectorID": "string",
+  "connectorID": "c3RyaW5n",
   "description": "string",
   "type": "UNKNOWN",
   "amount": 0,
   "asset": "string",
-  "sourceAccountID": "string",
-  "destinationAccountID": "string",
+  "sourceAccountID": "c3RyaW5n",
+  "destinationAccountID": "c3RyaW5n",
   "metadata": {
     "property1": "string",
     "property2": "string"
@@ -6614,7 +6614,7 @@ Lifecycle of a conversion.
     "data": [
       {
         "id": "string",
-        "connectorID": "string",
+        "connectorID": "c3RyaW5n",
         "provider": "string",
         "reference": "string",
         "createdAt": "2019-08-24T14:15:22Z",
@@ -6624,8 +6624,8 @@ Lifecycle of a conversion.
         "amount": 0,
         "asset": "string",
         "status": "UNKNOWN",
-        "sourceAccountID": "string",
-        "destinationAccountID": "string",
+        "sourceAccountID": "c3RyaW5n",
+        "destinationAccountID": "c3RyaW5n",
         "error": "string",
         "metadata": {
           "property1": "string",
@@ -6710,7 +6710,7 @@ Lifecycle of a conversion.
     "data": [
       {
         "id": "string",
-        "connectorID": "string",
+        "connectorID": "c3RyaW5n",
         "provider": "string",
         "reference": "string",
         "createdAt": "2019-08-24T14:15:22Z",
@@ -6720,8 +6720,8 @@ Lifecycle of a conversion.
         "asset": "string",
         "scheme": "string",
         "status": "UNKNOWN",
-        "sourceAccountID": "string",
-        "destinationAccountID": "string",
+        "sourceAccountID": "c3RyaW5n",
+        "destinationAccountID": "c3RyaW5n",
         "metadata": {
           "property1": "string",
           "property2": "string"
@@ -6769,7 +6769,7 @@ Lifecycle of a conversion.
 ```json
 {
   "id": "string",
-  "connectorID": "string",
+  "connectorID": "c3RyaW5n",
   "provider": "string",
   "reference": "string",
   "createdAt": "2019-08-24T14:15:22Z",
@@ -6779,8 +6779,8 @@ Lifecycle of a conversion.
   "amount": 0,
   "asset": "string",
   "status": "UNKNOWN",
-  "sourceAccountID": "string",
-  "destinationAccountID": "string",
+  "sourceAccountID": "c3RyaW5n",
+  "destinationAccountID": "c3RyaW5n",
   "error": "string",
   "metadata": {
     "property1": "string",
@@ -6858,7 +6858,7 @@ A payment Formance asked a connector to execute
 {
   "data": {
     "id": "string",
-    "connectorID": "string",
+    "connectorID": "c3RyaW5n",
     "provider": "string",
     "reference": "string",
     "createdAt": "2019-08-24T14:15:22Z",
@@ -6868,8 +6868,8 @@ A payment Formance asked a connector to execute
     "amount": 0,
     "asset": "string",
     "status": "UNKNOWN",
-    "sourceAccountID": "string",
-    "destinationAccountID": "string",
+    "sourceAccountID": "c3RyaW5n",
+    "destinationAccountID": "c3RyaW5n",
     "error": "string",
     "metadata": {
       "property1": "string",
@@ -7503,7 +7503,7 @@ A postal address
 
 ```json
 {
-  "connectorID": "string"
+  "connectorID": "c3RyaW5n"
 }
 
 ```
@@ -7976,7 +7976,7 @@ Whether a pool holds a fixed account list or is driven by a query
     "status": "PROCESSING",
     "createdAt": "2019-08-24T14:15:22Z",
     "updatedAt": "2019-08-24T14:15:22Z",
-    "connectorID": "string",
+    "connectorID": "c3RyaW5n",
     "createdObjectID": "string",
     "error": "string"
   }
@@ -8003,7 +8003,7 @@ Whether a pool holds a fixed account list or is driven by a query
   "status": "PROCESSING",
   "createdAt": "2019-08-24T14:15:22Z",
   "updatedAt": "2019-08-24T14:15:22Z",
-  "connectorID": "string",
+  "connectorID": "c3RyaW5n",
   "createdObjectID": "string",
   "error": "string"
 }
