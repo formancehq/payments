@@ -93,7 +93,6 @@
           goPkgs = import go-stable { inherit system; };
           go = goPkgs.go_1_27;
           buildGoModule = goPkgs.buildGo127Module;
-          # Preserve the existing linter version, using the shell's compiler.
           golangci-lint = pkgs-unstable.golangci-lint.override {
             buildGo126Module = buildGoModule;
           };
