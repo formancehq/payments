@@ -89,7 +89,7 @@ func setupConfig(conf any) Config {
 		vt := field.Type
 		// An optional field may be a pointer so that "unset" stays distinct
 		// from the zero value; it carries the data type it points to.
-		if vt.Kind() == reflect.Ptr {
+		if vt.Kind() == reflect.Pointer {
 			vt = vt.Elem()
 		}
 		var dataType Type

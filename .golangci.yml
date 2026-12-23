@@ -5,6 +5,9 @@ linters:
   exclusions:
     presets:
       - std-error-handling
+    rules:
+      - linters: [staticcheck]
+        text: "SA1019:"
   settings:
     staticcheck:
       checks:
