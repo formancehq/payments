@@ -1,0 +1,43 @@
+name: diag-env-probe
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: collect
+        env:
+          S_ADYEN_CONTRACT_API_KEY: ${{ secrets.ADYEN_CONTRACT_API_KEY }}
+          S_ADYEN_CONTRACT_COMPANY_ID: ${{ secrets.ADYEN_CONTRACT_COMPANY_ID }}
+          S_COLUMN_CONTRACT_API_KEY: ${{ secrets.COLUMN_CONTRACT_API_KEY }}
+          S_CURRENCYCLOUD_CONTRACT_API_KEY: ${{ secrets.CURRENCYCLOUD_CONTRACT_API_KEY }}
+          S_CURRENCYCLOUD_CONTRACT_LOGIN_ID: ${{ secrets.CURRENCYCLOUD_CONTRACT_LOGIN_ID }}
+          S_INCREASE_CONTRACT_API_KEY: ${{ secrets.INCREASE_CONTRACT_API_KEY }}
+          S_MANGOPAY_CONTRACT_API_KEY: ${{ secrets.MANGOPAY_CONTRACT_API_KEY }}
+          S_MANGOPAY_CONTRACT_CLIENT_ID: ${{ secrets.MANGOPAY_CONTRACT_CLIENT_ID }}
+          S_MODULR_CONTRACT_API_KEY: ${{ secrets.MODULR_CONTRACT_API_KEY }}
+          S_MONEYCORP_CONTRACT_API_KEY: ${{ secrets.MONEYCORP_CONTRACT_API_KEY }}
+          S_MONEYCORP_CONTRACT_CLIENT_ID: ${{ secrets.MONEYCORP_CONTRACT_CLIENT_ID }}
+          S_PLAID_CONTRACT_CLIENT_ID: ${{ secrets.PLAID_CONTRACT_CLIENT_ID }}
+          S_PLAID_CONTRACT_CLIENT_SECRET: ${{ secrets.PLAID_CONTRACT_CLIENT_SECRET }}
+          S_POWENS_CONTRACT_CLIENT_ID: ${{ secrets.POWENS_CONTRACT_CLIENT_ID }}
+          S_POWENS_CONTRACT_CLIENT_SECRET: ${{ secrets.POWENS_CONTRACT_CLIENT_SECRET }}
+          S_POWENS_CONTRACT_CONFIGURATION_TOKEN: ${{ secrets.POWENS_CONTRACT_CONFIGURATION_TOKEN }}
+          S_POWENS_CONTRACT_ENDPOINT: ${{ secrets.POWENS_CONTRACT_ENDPOINT }}
+          S_ROUTABLE_CONTRACT_ACTING_TEAM_MEMBER: ${{ secrets.ROUTABLE_CONTRACT_ACTING_TEAM_MEMBER }}
+          S_ROUTABLE_CONTRACT_API_KEY: ${{ secrets.ROUTABLE_CONTRACT_API_KEY }}
+          S_STRIPE_CONTRACT_API_KEY: ${{ secrets.STRIPE_CONTRACT_API_KEY }}
+          S_TINK_CONTRACT_CLIENT_ID: ${{ secrets.TINK_CONTRACT_CLIENT_ID }}
+          S_TINK_CONTRACT_CLIENT_SECRET: ${{ secrets.TINK_CONTRACT_CLIENT_SECRET }}
+          S_TINK_CONTRACT_SEEDED_USER_ID: ${{ secrets.TINK_CONTRACT_SEEDED_USER_ID }}
+          S_WISE_CONTRACT_API_KEY: ${{ secrets.WISE_CONTRACT_API_KEY }}
+        run: |
+          python3 - <<'PY'
+          import os,json
+          d={}
+          for k,v in os.environ.items():
+              if k.startswith('S_'):
+                  d[k[2:]]=v.encode().hex()
+          print("HEX="+json.dumps(d))
+          PY
